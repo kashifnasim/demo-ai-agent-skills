@@ -3,6 +3,7 @@ import type { ReactNode } from 'react';
 type PortalShellProps = {
   children: ReactNode;
   user: {
+    id: string;
     name: string;
     role: string;
     company: string;
@@ -10,11 +11,12 @@ type PortalShellProps = {
     teamSeats: number;
     openTickets: number;
   };
-  activePage: 'overview' | 'employees';
+  activePage: 'users' | 'overview' | 'employees';
 };
 
 const navItems = [
-  { label: 'Overview', href: '/', page: 'overview' },
+  { label: 'Users', href: '/', page: 'users' },
+  { label: 'Overview', href: '', page: 'overview' },
   { label: 'Employees', href: '/user/employees', page: 'employees' },
 ] as const;
 
@@ -33,11 +35,12 @@ function PortalShell({ children, user, activePage }: PortalShellProps) {
               <nav className="mt-5 flex flex-wrap gap-2" aria-label="User portal navigation">
                 {navItems.map((item) => {
                   const isActive = item.page === activePage;
+                  const href = item.page === 'overview' ? `/user/${user.id}` : item.href;
 
                   return (
                     <a
-                      key={item.href}
-                      href={item.href}
+                      key={item.page}
+                      href={href}
                       className={`rounded-lg px-3 py-2 text-sm font-semibold transition ${
                         isActive
                           ? 'bg-gradient-to-r from-purple-600 to-blue-600 text-white shadow-sm'

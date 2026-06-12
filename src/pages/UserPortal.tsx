@@ -6,11 +6,13 @@ import SupportTickets from '../components/SupportTickets';
 import activity from '../data/activity.json';
 import notifications from '../data/notifications.json';
 import tickets from '../data/tickets.json';
-import users from '../data/users.json';
+import type { User } from '../components/UserTable';
 
-const user = users[0];
+type UserPortalProps = {
+  user: User;
+};
 
-function UserPortal() {
+function UserPortal({ user }: UserPortalProps) {
   return (
     <>
       <div className="grid gap-6 lg:grid-cols-2">
