@@ -40,7 +40,7 @@ function PortalShell({ children, user, activePage }: PortalShellProps) {
                       href={item.href}
                       className={`rounded-lg px-3 py-2 text-sm font-semibold transition ${
                         isActive
-                          ? 'bg-white text-slate-950'
+                          ? 'bg-gradient-to-r from-purple-600 to-blue-600 text-white shadow-sm'
                           : 'bg-white/10 text-slate-200 hover:bg-white/15 hover:text-white'
                       }`}
                     >
