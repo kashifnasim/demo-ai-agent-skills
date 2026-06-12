@@ -2,7 +2,9 @@ import { useEffect, useState } from 'react';
 import EmployeeSummaryCards from '../components/EmployeeSummaryCards';
 import EmployeeTable, { type Employee } from '../components/EmployeeTable';
 import employeesData from '../data/employees.json';
-import user from '../data/user.json';
+import users from '../data/users.json';
+
+const user = users[0];
 
 function EmployeesView() {
   const [employees, setEmployees] = useState<Employee[]>([]);

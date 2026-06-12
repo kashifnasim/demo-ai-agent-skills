@@ -1,14 +1,16 @@
 import PortalShell from './components/PortalShell';
-import user from './data/user.json';
+import users from './data/users.json';
 import EmployeesView from './pages/EmployeesView';
 import UserPortal from './pages/UserPortal';
+
+const currentUser = users[0];
 
 function App() {
   const path = window.location.pathname;
   const isEmployeesPage = path === '/user/employees';
 
   return (
-    <PortalShell user={user} activePage={isEmployeesPage ? 'employees' : 'overview'}>
+    <PortalShell user={currentUser} activePage={isEmployeesPage ? 'employees' : 'overview'}>
       {isEmployeesPage ? <EmployeesView /> : <UserPortal />}
     </PortalShell>
   );

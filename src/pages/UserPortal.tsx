@@ -6,7 +6,9 @@ import SupportTickets from '../components/SupportTickets';
 import activity from '../data/activity.json';
 import notifications from '../data/notifications.json';
 import tickets from '../data/tickets.json';
-import user from '../data/user.json';
+import users from '../data/users.json';
+
+const user = users[0];
 
 function UserPortal() {
   return (
