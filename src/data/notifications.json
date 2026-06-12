@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "message": "Your Business Plus renewal is coming up in September.",
+    "level": "Info",
+    "date": "Jun 11"
+  },
+  {
+    "id": 2,
+    "message": "A new admin activity report is ready to download.",
+    "level": "Success",
+    "date": "Jun 10"
+  },
+  {
+    "id": 3,
+    "message": "One support ticket needs your response.",
+    "level": "Warning",
+    "date": "Jun 9"
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "Updated billing contact",
+    "description": "Changed the primary billing contact to Finance Ops.",
+    "time": "Today, 9:42 AM",
+    "type": "Account"
+  },
+  {
+    "id": 2,
+    "title": "Added two team seats",
+    "description": "Seats were assigned to the regional support team.",
+    "time": "Yesterday, 3:18 PM",
+    "type": "Team"
+  },
+  {
+    "id": 3,
+    "title": "Downloaded usage report",
+    "description": "Exported the Q2 activity report as a CSV file.",
+    "time": "Jun 8, 2026",
+    "type": "Reports"
+  }
+]
