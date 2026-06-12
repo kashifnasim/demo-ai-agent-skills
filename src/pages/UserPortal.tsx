@@ -15,12 +15,12 @@ type UserPortalProps = {
 function UserPortal({ user }: UserPortalProps) {
   return (
     <>
-      <div className="grid gap-6 lg:grid-cols-2">
+      <div className="grid gap-6 lg:grid-cols-[0.95fr_1.05fr]">
         <ProfileSummary user={user} />
         <AccountSummary account={user} />
       </div>
 
-      <div className="grid gap-6 lg:grid-cols-[1.1fr_0.9fr]">
+      <div className="grid gap-6 lg:grid-cols-[1.15fr_0.85fr]">
         <RecentActivity activity={activity} />
         <NotificationsList notifications={notifications} />
       </div>

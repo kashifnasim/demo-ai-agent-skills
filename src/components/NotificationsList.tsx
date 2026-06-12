@@ -22,7 +22,7 @@ function NotificationsList({ notifications }: NotificationsListProps) {
     <DashboardCard title="Notifications" eyebrow="Updates">
       <div className="space-y-3">
         {notifications.map((notification) => (
-          <article key={notification.id} className="rounded-lg border border-slate-200 px-3 py-3">
+          <article key={notification.id} className="rounded-lg border border-slate-200 bg-slate-50 px-4 py-3">
             <div className="mb-2 flex items-center justify-between gap-3">
               <span
                 className={`rounded-full px-2.5 py-1 text-xs font-semibold ${
@@ -33,7 +33,7 @@ function NotificationsList({ notifications }: NotificationsListProps) {
               </span>
               <span className="text-xs font-medium text-slate-500">{notification.date}</span>
             </div>
-            <p className="text-sm text-slate-700">{notification.message}</p>
+            <p className="text-sm leading-6 text-slate-700">{notification.message}</p>
           </article>
         ))}
       </div>

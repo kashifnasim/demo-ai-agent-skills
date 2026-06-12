@@ -21,9 +21,9 @@ const priorityStyles: Record<string, string> = {
 function SupportTickets({ tickets }: SupportTicketsProps) {
   return (
     <DashboardCard title="Support Tickets" eyebrow="Service">
-      <div className="divide-y divide-slate-200">
+      <div className="overflow-hidden rounded-lg border border-slate-200">
         {tickets.map((ticket) => (
-          <article key={ticket.id} className="py-3 first:pt-0 last:pb-0">
+          <article key={ticket.id} className="bg-white px-4 py-4 even:bg-slate-50">
             <div className="flex flex-wrap items-start justify-between gap-3">
               <div>
                 <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">{ticket.id}</p>
@@ -38,8 +38,8 @@ function SupportTickets({ tickets }: SupportTicketsProps) {
               </span>
             </div>
             <div className="mt-3 flex flex-wrap gap-2 text-xs font-medium text-slate-600">
-              <span>{ticket.status}</span>
-              <span>Updated {ticket.updatedAt}</span>
+              <span className="rounded-full bg-white px-2.5 py-1 ring-1 ring-slate-200">{ticket.status}</span>
+              <span className="rounded-full bg-white px-2.5 py-1 ring-1 ring-slate-200">Updated {ticket.updatedAt}</span>
             </div>
           </article>
         ))}

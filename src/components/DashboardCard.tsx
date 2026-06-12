@@ -8,12 +8,12 @@ type DashboardCardProps = {
 
 function DashboardCard({ title, eyebrow, children }: DashboardCardProps) {
   return (
-    <section className="rounded-lg border border-slate-200 bg-white p-5 shadow-sm">
-      <div className="mb-4">
+    <section className="rounded-lg border border-slate-200 bg-white p-5 shadow-sm shadow-slate-200/60">
+      <div className="mb-5 border-b border-slate-100 pb-4">
         {eyebrow ? (
           <p className="text-xs font-semibold uppercase tracking-wide text-teal-700">{eyebrow}</p>
         ) : null}
-        <h2 className="text-base font-semibold text-slate-950">{title}</h2>
+        <h2 className="mt-1 text-base font-semibold text-slate-950">{title}</h2>
       </div>
       {children}
     </section>
