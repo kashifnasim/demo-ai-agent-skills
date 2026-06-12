@@ -1,0 +1,130 @@
+[
+  {
+    "id": "emp-001",
+    "name": "Avery Brooks",
+    "email": "avery.brooks@example.com",
+    "role": "Store Operations Lead",
+    "department": "Operations",
+    "status": "Active"
+  },
+  {
+    "id": "emp-002",
+    "name": "Priya Nair",
+    "email": "priya.nair@example.com",
+    "role": "Inventory Analyst",
+    "department": "Merchandising",
+    "status": "Active"
+  },
+  {
+    "id": "emp-003",
+    "name": "Jordan Lee",
+    "email": "jordan.lee@example.com",
+    "role": "Customer Success Manager",
+    "department": "Customer Experience",
+    "status": "Active"
+  },
+  {
+    "id": "emp-004",
+    "name": "Sofia Martinez",
+    "email": "sofia.martinez@example.com",
+    "role": "Payroll Coordinator",
+    "department": "Finance",
+    "status": "On Leave"
+  },
+  {
+    "id": "emp-005",
+    "name": "Marcus Green",
+    "email": "marcus.green@example.com",
+    "role": "Regional Manager",
+    "department": "Operations",
+    "status": "Active"
+  },
+  {
+    "id": "emp-006",
+    "name": "Emily Carter",
+    "email": "emily.carter@example.com",
+    "role": "Benefits Specialist",
+    "department": "People",
+    "status": "Active"
+  },
+  {
+    "id": "emp-007",
+    "name": "Noah Singh",
+    "email": "noah.singh@example.com",
+    "role": "IT Support Specialist",
+    "department": "Technology",
+    "status": "Active"
+  },
+  {
+    "id": "emp-008",
+    "name": "Grace Kim",
+    "email": "grace.kim@example.com",
+    "role": "Visual Merchandiser",
+    "department": "Merchandising",
+    "status": "Active"
+  },
+  {
+    "id": "emp-009",
+    "name": "Owen Patel",
+    "email": "owen.patel@example.com",
+    "role": "Financial Analyst",
+    "department": "Finance",
+    "status": "Active"
+  },
+  {
+    "id": "emp-010",
+    "name": "Lena Wright",
+    "email": "lena.wright@example.com",
+    "role": "Training Coordinator",
+    "department": "People",
+    "status": "On Leave"
+  },
+  {
+    "id": "emp-011",
+    "name": "Daniel Nguyen",
+    "email": "daniel.nguyen@example.com",
+    "role": "Procurement Lead",
+    "department": "Supply Chain",
+    "status": "Active"
+  },
+  {
+    "id": "emp-012",
+    "name": "Isabella Rossi",
+    "email": "isabella.rossi@example.com",
+    "role": "Marketing Specialist",
+    "department": "Marketing",
+    "status": "Active"
+  },
+  {
+    "id": "emp-013",
+    "name": "Ethan Brown",
+    "email": "ethan.brown@example.com",
+    "role": "Loss Prevention Manager",
+    "department": "Operations",
+    "status": "Active"
+  },
+  {
+    "id": "emp-014",
+    "name": "Mia Thompson",
+    "email": "mia.thompson@example.com",
+    "role": "Data Analyst",
+    "department": "Technology",
+    "status": "Active"
+  },
+  {
+    "id": "emp-015",
+    "name": "Caleb Wilson",
+    "email": "caleb.wilson@example.com",
+    "role": "Warehouse Supervisor",
+    "department": "Supply Chain",
+    "status": "Active"
+  },
+  {
+    "id": "emp-016",
+    "name": "Harper Scott",
+    "email": "harper.scott@example.com",
+    "role": "Client Support Lead",
+    "department": "Customer Experience",
+    "status": "Active"
+  }
+]
